@@ -20,6 +20,7 @@ In order to test this function, you must have connected to wephone's agent panel
 When the make_call function is called, wePhone will first call the agent connected on the same browser, only when the agent answers the call will the called number get dialed. 
 
 Code example:
+> 
     <script>
         var success_cb = function(data) {
             console.log("Success: ", data);

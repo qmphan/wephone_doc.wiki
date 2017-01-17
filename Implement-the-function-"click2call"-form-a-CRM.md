@@ -3,15 +3,15 @@ To implement the function click to call form a back-office, you'll need to follo
 1. Include this javascript in every page that need the function Click2call
 <script src="https://admin.wephone.io/public/libs/1.0/wephone_callcenter_1.0.1.js"></script>
 2. To make a call using javascript, you need to call this function:
-wePhoneCallCenter.make_call(<called number>, <calling number>, <queue_id>, <queue_name>, <custom_data>, <success_cb>, <error_cb>);
+wePhoneCallCenter.make_call(called_number, calling_number, queue_id, queue_name, custom_data, success_cb, error_cb);
 Parameters:
-<called_number>: The number to be called
-<calling_number>: The displayed calling number
-<queue_id>: ID of the queue
-<queue_name>: Name of the queue (configurable from queue edit page)
-<custom_data>: Custom data in JSON format. This data will be attached to the call can can be read using our statistics API.
-<success_cb>: The success callback function
-<error_cb>: The error callback function
+called_number: The number to be called
+calling_number: The displayed calling number
+queue_id: ID of the queue
+queue_name: Name of the queue (configurable from queue edit page)
+custom_data: Custom data in JSON format. This data will be attached to the call can can be read using our statistics API.
+success_cb: The success callback function
+error_cb: The error callback function
 
 Example:
 wePhoneCallCenter.make_call('0122334455', null, null, 'Queue 1', '{"callee_type": "parent"}'); // Make an outgoing call to the number 0122334455 and account it to the "Queue 1".

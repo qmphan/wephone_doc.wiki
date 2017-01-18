@@ -1,3 +1,3 @@
 Welcome to the wephone wiki!
 
-[[Implement the function "click2call" form a back office]]
+[[Implement the function "click2call" from a back office/CRM]]
